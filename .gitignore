@@ -1,7 +1,50 @@
+# Dependencies
 node_modules/
+.pnp
+.pnp.js
+
+# Build & TypeScript outputs
 dist/
-coverage/
+dist-types/
+build/
+out/
+release/
 *.tsbuildinfo
+
+# Vite & tool caches
+.vite/
+.eslintcache
+.cache/
+
+# Test & coverage outputs
+coverage/
+playwright-report/
+test-results/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables & local secrets
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+
+# Local database & desktop runtime artifacts
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
