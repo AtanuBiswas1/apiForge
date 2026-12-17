@@ -1,0 +1,20 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/shared" },
+    { "path": "packages/domain" },
+    { "path": "packages/variable-engine" },
+    { "path": "packages/auth" },
+    { "path": "packages/runtime" },
+    { "path": "packages/storage" },
+    { "path": "packages/test-engine" },
+    { "path": "packages/script-engine" },
+    { "path": "packages/openapi" },
+    { "path": "apps/web" },
+    { "path": "apps/desktop" },
+    { "path": "apps/cli" },
+    { "path": "services/api" },
+    { "path": "services/mock-server" },
+    { "path": "services/monitoring" }
+  ]
+}

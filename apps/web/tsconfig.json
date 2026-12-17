@@ -1,0 +1,23 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "rootDir": "src",
+    "outDir": "dist-types",
+    "emitDeclarationOnly": true
+  },
+  "references": [
+    { "path": "../../packages/shared" },
+    { "path": "../../packages/domain" },
+    { "path": "../../packages/variable-engine" },
+    { "path": "../../packages/auth" },
+    { "path": "../../packages/runtime" },
+    { "path": "../../packages/storage" },
+    { "path": "../../packages/test-engine" },
+    { "path": "../../packages/openapi" }
+  ],
+  "include": ["src"]
+}

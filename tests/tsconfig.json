@@ -1,0 +1,21 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "references": [
+    { "path": "../packages/shared" },
+    { "path": "../packages/domain" },
+    { "path": "../packages/variable-engine" },
+    { "path": "../packages/auth" },
+    { "path": "../packages/test-engine" },
+    { "path": "../packages/openapi" },
+    { "path": "../packages/runtime" },
+    { "path": "../packages/storage" },
+    { "path": "../apps/web" }
+  ],
+  "include": ["./**/*.ts", "./**/*.tsx"]
+}

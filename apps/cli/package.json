@@ -1,0 +1,23 @@
+{
+  "name": "@apiforge/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "dependencies": {
+    "@apiforge/auth": "0.1.0",
+    "@apiforge/domain": "0.1.0",
+    "@apiforge/openapi": "0.1.0",
+    "@apiforge/runtime": "0.1.0",
+    "@apiforge/shared": "0.1.0",
+    "@apiforge/storage": "0.1.0",
+    "@apiforge/test-engine": "0.1.0",
+    "@apiforge/variable-engine": "0.1.0"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc --noEmit",
+    "clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\""
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "references": [
+    { "path": "../../packages/shared" },
+    { "path": "../../packages/domain" },
+    { "path": "../../packages/variable-engine" },
+    { "path": "../../packages/auth" },
+    { "path": "../../packages/runtime" },
+    { "path": "../../packages/storage" },
+    { "path": "../../packages/test-engine" }
+  ],
+  "include": ["src"]
+}
